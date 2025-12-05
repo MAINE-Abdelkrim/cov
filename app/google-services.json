@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "328530618564",
+    "firebase_url": "https://covoitapp-59d69-default-rtdb.firebaseio.com",
+    "project_id": "covoitapp-59d69",
+    "storage_bucket": "covoitapp-59d69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328530618564:android:8c63b7934cb9d52c974191",
+        "android_client_info": {
+          "package_name": "com.mooriIt.covoitapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEuVOGCvwqk3PhE6NMtz7U5pdZZH7EGfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

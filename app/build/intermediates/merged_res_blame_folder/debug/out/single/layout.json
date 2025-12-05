@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_create_trip.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_create_trip.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_main_map.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_main_map.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_role_selection.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_role_selection.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_register.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_login.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/item_ride.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/item_ride.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_my_reservations.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_my_reservations.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_profile.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-mergeDebugResources-37:/layout/activity_trips_list.xml",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_trips_list.xml"
+    }
+]

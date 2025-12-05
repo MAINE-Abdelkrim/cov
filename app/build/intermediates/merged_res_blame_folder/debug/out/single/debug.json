@@ -1,0 +1,126 @@
+[
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_register.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_main_map.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_main_map.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_my_reservations.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_my_reservations.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/xml_backup_rules.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_create_trip.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_create_trip.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_trips_list.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_trips_list.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/xml_data_extraction_rules.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_login.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_role_selection.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_role_selection.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/drawable-ldpi_ic_launcher_foreground.png.flat",
+        "source": "com.mooriIt.covoitapp-pngs-33:/drawable-ldpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_item_ride.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/item_ride.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mooriIt.covoitapp-merged_res-38:/layout_activity_profile.xml.flat",
+        "source": "com.mooriIt.covoitapp-main-40:/layout/activity_profile.xml"
+    }
+]
